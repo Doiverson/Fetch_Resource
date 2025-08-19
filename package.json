@@ -1,0 +1,12 @@
+{
+  "name": "fetch-resource",
+  "version": "1.0.0",
+  "description": "Utilities to fetch and mirror website resources locally",
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch_with_playwright.mjs $URL ./saved",
+  },
+  "dependencies": {
+    "playwright": "^1.46.0"
+  }
+}
